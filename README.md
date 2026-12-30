@@ -8,16 +8,12 @@ A mobile-first personal finance PWA for tracking monthly income, expenses, savin
 - Monthly spending budget and progress indicator
 - CSV export
 - Arabic / French language toggle
-- Local-first storage using browser localStorage
-- Optional Supabase email/password authentication and cloud sync
-- Per-user cloud data in `public.user_finance_data`, protected by Row Level Security
+- Local-only storage using browser localStorage (no account, server, or cloud sync)
 - Basic offline support through a service worker
 
 ## Architecture
 - Static frontend: `index.html`, `styles.css`, and `app.js`
-- Supabase JS v2 loaded from jsDelivr with an unpkg fallback
-- Supabase project URL and publishable key are currently configured in `app.js`
-- Vercel hosts the static app; Supabase provides authentication and PostgreSQL storage
+- Vercel hosts the static app; all personal finance data stays in the user’s browser storage
 
 ## Run locally
 Serve this folder over HTTP (service workers do not work from `file://`). For example:
@@ -28,11 +24,6 @@ python -m http.server 8080
 
 Then open `http://localhost:8080`.
 
-## Authentication and email setup
-The hosted Supabase built-in email service is intended for testing and has strict delivery limits. For reliable signup to arbitrary addresses, configure custom SMTP in Supabase Auth. During private development only, email confirmation may be disabled temporarily; re-enable it before public launch. The current UI displays a clear explanation when Supabase returns an email rate-limit error.
-
 ## Data and security notes
-- Transaction and budget data remain local until a user signs in.
-- Signed-in users can read and write only their own row in `user_finance_data`.
-- Never place a Supabase secret/service-role key in frontend code or commit one to this repository.
+- Transaction and budget data remain on the current device in browser storage. Clearing browser/site data or uninstalling the browser may remove them; export backups regularly.
 - Before a public SaaS launch, add privacy/legal review, backup and recovery procedures, abuse protection, and a full security review.
