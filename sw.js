@@ -1,4 +1,4 @@
-const CACHE='masrofi-v2';
+const CACHE='masrofi-v3';
 const CORE=['./','./index.html','./styles.css','./manifest.webmanifest'];
 
 self.addEventListener('install',event=>{
