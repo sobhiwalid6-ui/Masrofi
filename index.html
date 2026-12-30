@@ -22,5 +22,32 @@
   <dialog id="budgetDialog"><form id="budgetForm" method="dialog"><div class="dialog-head"><div><p class="eyebrow" data-i18n="monthlyLimit">حدّ الشهر</p><h2 data-i18n="setBudget">حدد الميزانية</h2></div><button type="button" class="close-btn" data-close="budgetDialog">×</button></div><label><span data-i18n="budgetAmount">الميزانية الشهرية (DH)</span><input id="budgetInput" type="number" min="0" step="1" placeholder="مثلاً 5000"></label><button class="primary-btn" type="submit" data-i18n="save">حفظ</button></form></dialog>
   <dialog id="settingsDialog"><form method="dialog"><div class="dialog-head"><div><p class="eyebrow" data-i18n="preferences">التفضيلات</p><h2 data-i18n="settings">الإعدادات</h2></div><button type="button" class="close-btn" data-close="settingsDialog">×</button></div><p class="muted" data-i18n="localDataNotice">بيانات النسخة التجريبية محفوظة في هذا المتصفح فقط.</p><p class="muted" id="cloudStatus">البيانات محلية حتى تسجيل الدخول</p><button type="button" class="primary-btn" id="cloudAuthBtn">ربط الحساب والمزامنة</button><button type="button" class="danger-btn" id="clearData" data-i18n="clearData">مسح جميع البيانات</button></form></dialog>
   <dialog id="authDialog"><form id="authForm"><div class="dialog-head"><div><p class="eyebrow">MASROFI CLOUD</p><h2>الحساب والمزامنة</h2></div><button type="button" class="close-btn" id="authClose">×</button></div><label>البريد الإلكتروني<input id="authEmail" type="email" autocomplete="email" required></label><label>كلمة المرور<input id="authPassword" type="password" minlength="6" autocomplete="current-password" required></label><button class="primary-btn" id="authSubmit" type="submit">دخول</button><button class="text-btn" id="authModeToggle" type="button">إنشاء حساب جديد</button></form></dialog>
-  <div id="toast" role="status" aria-live="polite"></div><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="app.js"></script>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script>
+    (function () {
+      const sources = [
+        'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2',
+        'https://unpkg.com/@supabase/supabase-js@2'
+      ];
+      function loadSupabase(index) {
+        const script = document.createElement('script');
+        script.src = sources[index];
+        script.onload = function () {
+          const app = document.createElement('script');
+          app.src = './app.js';
+          document.body.appendChild(app);
+        };
+        script.onerror = function () {
+          if (index + 1 < sources.length) loadSupabase(index + 1);
+          else {
+            const toast = document.getElementById('toast');
+            toast.textContent = 'تعذر تحميل خدمة تسجيل الدخول. تحقق من الاتصال بالإنترنت ثم أعد تحميل الصفحة.';
+            toast.classList.add('show');
+          }
+        };
+        document.head.appendChild(script);
+      }
+      loadSupabase(0);
+    })();
+  </script>
 </body></html>
