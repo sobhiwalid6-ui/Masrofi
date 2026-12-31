@@ -336,3 +336,71 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline-color:#00e
 .page-hidden{display:none!important}.month-actions{display:flex;align-items:center;gap:8px}.budget-top-btn,.quick-add-top{width:40px;height:40px;display:grid;place-items:center}.budget-top-btn svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.quick-add-top{font-size:22px;color:#fff;background:linear-gradient(140deg,#245bff,#00a9ff);border:1px solid #83aaff55}.bottom-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;padding-inline:8px}.nav-item{min-width:0}.nav-item small{font-size:9px;white-space:nowrap}.tool-page{padding-bottom:12px}.transactions-heading-wrap{padding-bottom:10px}
 
 .receipt-ocr-details{margin:8px 0;padding:10px;border:1px solid #ffffff20;border-radius:12px;background:#ffffff08}.receipt-ocr-details summary{cursor:pointer;color:var(--muted,#9aa8bd);font-size:12px}.receipt-ocr-details pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:180px;overflow:auto;font-size:12px;line-height:1.6;color:var(--text,#fff)}
+
+
+/* Restore Masrofi's original light interface */
+:root{
+ --navy:#10243a;--navy2:#173650;--blue:#3478b8;--blue2:#4b83ee;
+ --wine:#8f2448;--wine2:#b33b60;--teal:#16a085;--green:#16866e;
+ --emerald:#16a879;--ink:#182b3b;--muted:#82909c;--line:#e8edf1;
+ --paper:#f5f7f9;--white:#fff;--red:#d66b66;color-scheme:light;
+}
+html,body{background:#f5f7f9;color:var(--ink)}
+body{background:radial-gradient(ellipse at 10% 0%,#dce8ff 0,transparent 34%),#f5f7f9}
+.app-shell{color:var(--ink);background:#fbfcfd;background-image:none;box-shadow:0 0 50px #142c4010}
+.topbar{background:#fff;border-bottom:1px solid var(--line);box-shadow:none}
+.brand b,h1,h2{color:var(--ink);text-shadow:none}
+.brand small,.muted,.stat-label,.tx-main small,.reminder-title small{color:var(--muted)}
+.eyebrow{color:var(--blue);text-shadow:none}
+.icon-btn{color:var(--navy);background:#fff;border:1px solid var(--line);box-shadow:none}
+.icon-btn svg{stroke:currentColor}
+#monthPicker{color:var(--ink);background:#fff;border:1px solid var(--line);color-scheme:light;box-shadow:none}
+.stat-card,.insight-card,.reminder-card,.transaction,.empty{
+ color:var(--ink);background:#fff;border:1px solid var(--line);box-shadow:0 5px 18px #1b31550a;
+}
+.stat-card strong,.insight-card-head b{color:var(--ink)}
+.income-icon{background:#e8f6f1;color:#16866e}.expense-icon{background:#fff0ee;color:#d66b66}.saving-icon{background:#edf3fb;color:#3478b8}
+.insight-chip{color:#315f8b;background:#edf4fb;border-color:#dce7f2}
+.insight-card-head small,.chart-day small,.insight-empty{color:var(--muted)}
+.blue-mini{background:#edf3fb;color:#3478b8}.wine-mini{background:#f8edf1;color:#8f2448}
+.chart-value{color:#52677a}.chart-track{background:#edf1f4}
+.chart-track span{background:linear-gradient(180deg,#6b9cff,#3478b8);box-shadow:none}
+.chart-day:nth-child(2n) .chart-track span{background:linear-gradient(180deg,#d98aa1,#a83c60);box-shadow:none}
+.category-symbol{background:#edf3f8;color:#3478b8}.category-info b{color:var(--ink)}.category-info strong{color:#a83c60}
+.category-track{background:#edf1f4}.category-track span{background:linear-gradient(90deg,#8f2448,#c96b88);box-shadow:none}
+.reminder-icon{background:#edf5f4;color:var(--teal)}
+.reminder-card.is-overdue{background:#fffafa;border-color:#f0c9c5}
+.due-label{color:var(--green);background:#eaf6f1}.due-label.overdue{color:#b64c48;background:#fff0ee}
+.paid-btn{background:#e8f6f1;color:#13795f}.subtle-btn,.backup-btn{color:#566675;background:#f1f4f6;border:0}
+.delete-reminder{color:#b64c48}.notification-hint{color:var(--muted)}
+.tx-icon{background:#edf3f8;color:var(--blue)}.tx-amount.income{color:var(--green)}.tx-amount.expense{color:var(--red)}
+.delete-tx{color:#aab4bd}.empty{border-style:dashed;border-color:#d9e1e7}.empty span{background:#edf4f7;color:var(--blue)}.empty p{color:var(--muted)}
+.bottom-nav{background:rgba(255,255,255,.96);border-top:1px solid var(--line);box-shadow:0 -7px 24px #1b31500a;backdrop-filter:blur(15px);z-index:20}
+.nav-item{color:#97a3ad}.nav-item.active{color:#285fc9;text-shadow:none}
+.nav-item svg{stroke:currentColor}
+dialog{color:var(--ink);background:#fff;border:0;box-shadow:0 25px 80px #10243a35}
+.dialog-head h2{color:var(--ink)}.close-btn{color:var(--muted);background:#f1f4f6;border:0}
+label{color:var(--ink)}label input,label select{color:var(--ink);background:#fbfcfd;border:1px solid #dfe6eb;color-scheme:light;box-shadow:none}
+label input::placeholder{color:#82909c}
+.type-switch{background:#f0f3f5;border:0}.type-btn{color:var(--muted)}
+.type-btn.selected{color:var(--navy);background:#fff;box-shadow:0 2px 7px #10243a12}
+.primary-btn{color:#fff;background:linear-gradient(115deg,#17376b,#2864d7);border:0;box-shadow:0 7px 16px #2864d72b}
+.danger-btn{color:#b64c48;background:#fff0ee;border:0}
+.import-label{border-color:#d7e0e6}
+#toast{color:#fff;background:var(--navy);border:0;box-shadow:0 8px 24px #10243a35}
+button:focus-visible,input:focus-visible,select:focus-visible{outline-color:#67b9df}
+.feature-panel{color:var(--ink);background:#fff;border:1px solid var(--line);box-shadow:0 5px 18px #1b31550a}
+.feature-panel h2{color:var(--ink)}
+.goal-card,.receipt-card{background:#fff;border:1px solid var(--line)}
+.goal-delete{color:#b64c48;background:#fff0ee}
+.goal-amount,.goal-meta,.receipt-card small{color:var(--muted)}
+.goal-track{background:#edf1f4}.goal-track span{background:linear-gradient(90deg,#3478b8,#16a879);box-shadow:none}
+.forecast-panel h2{color:#16866e;text-shadow:none}
+.advisor-panel #advisorText p{background:#f4f7fa;color:#405367;border-inline-start:3px solid #16a879}
+.receipt-card strong{color:#16866e}.receipt-preview{border-color:var(--line)}
+.cat-budget-row>div:first-child{color:#405367}.cat-budget-row span{color:var(--muted)}
+.cat-budget-track{background:#edf1f4}
+#receiptOCRRun{border-color:#b9ddd3;background:linear-gradient(100deg,#eaf7f3,#edf4fb);color:#176b59}
+.receipt-ocr-details{border-color:var(--line);background:#f8fafc}
+.receipt-ocr-details pre{color:#405367}
+@media(min-width:600px){.app-shell{border-color:#e6eaf2;box-shadow:0 20px 70px #1b315014}}
