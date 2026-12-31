@@ -155,3 +155,159 @@ body{
 @media(min-width:600px){
   body{background-image:radial-gradient(ellipse at 12% 8%,rgba(72,124,224,.3),transparent 35%),radial-gradient(ellipse at 88% 28%,rgba(152,43,80,.2),transparent 32%),linear-gradient(145deg,#101d3b,#17294d 52%,#101d3b)}
 }
+
+
+/* YEAR 3000 — Masrofi dark neon finance interface */
+:root{
+ --navy:#071323;--navy2:#0b1d35;--blue:#245bff;--blue2:#5484ff;
+ --wine:#ff365f;--wine2:#ff6680;--emerald:#00e6a0;
+ --ink:#eaf1ff;--muted:#8da2c2;--line:rgba(118,157,220,.19);
+ --paper:#071323;--white:#101f36;--red:#ff4166;
+ color-scheme:dark;
+}
+html{background:#050d19}
+body{
+ color:#eaf1ff;
+ background:
+  radial-gradient(ellipse at 8% 4%,rgba(36,91,255,.25),transparent 35%),
+  radial-gradient(ellipse at 92% 20%,rgba(0,230,160,.12),transparent 30%),
+  radial-gradient(ellipse at 75% 90%,rgba(255,54,95,.12),transparent 32%),
+  linear-gradient(145deg,#050d19 0%,#091a31 48%,#060e1d 100%);
+ background-attachment:fixed;
+}
+.app-shell{
+ color:#eaf1ff;
+ background-color:#091629;
+ background-image:
+  radial-gradient(ellipse at 5% 2%,rgba(36,91,255,.12),transparent 32%),
+  radial-gradient(ellipse at 100% 34%,rgba(0,230,160,.055),transparent 28%),
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360' viewBox='0 0 360 360'%3E%3Cg fill='none' stroke='%233e7bff' stroke-opacity='.12' stroke-width='1'%3E%3Cpath d='M0 275L55 245 105 258 160 190 215 208 270 135 360 90'/%3E%3Cpath d='M0 294L55 264 105 277 160 209 215 227 270 154 360 109' stroke-dasharray='3 8'/%3E%3Ccircle cx='270' cy='135' r='35'/%3E%3Ccircle cx='270' cy='135' r='49'/%3E%3C/g%3E%3Cg fill='none' stroke='%2300e6a0' stroke-opacity='.12'%3E%3Cpath d='M28 45h52v52H28zM38 55h32v32H38z'/%3E%3C/g%3E%3Cg fill='%23ff365f' fill-opacity='.14'%3E%3Ccircle cx='310' cy='300' r='3'/%3E%3Ccircle cx='328' cy='300' r='3'/%3E%3Ccircle cx='346' cy='300' r='3'/%3E%3C/g%3E%3C/svg%3E");
+ background-size:auto,auto,360px 360px;
+ background-repeat:no-repeat,no-repeat,repeat;
+ box-shadow:0 0 70px #0008;
+}
+.topbar{
+ background:rgba(7,19,35,.88);
+ border-bottom:1px solid rgba(91,139,230,.22);
+ box-shadow:0 8px 28px #0003;
+}
+.brand b{color:#f1f6ff;text-shadow:0 0 18px #326fff45}
+.brand small{color:#8299bb}
+.brand-mark{
+ color:#fff;background:linear-gradient(145deg,#1644ba,#347aff);
+ border:1px solid #83aaff55;box-shadow:0 0 22px #245bff55, inset 0 1px #ffffff45;
+}
+.icon-btn{
+ color:#b9d0ff;background:linear-gradient(145deg,#122744,#0c1b31);
+ border:1px solid #3265b84d;box-shadow:inset 0 1px #ffffff0a,0 4px 14px #0003;
+}
+.icon-btn svg{stroke:#8fb3ff}
+main{background:transparent}
+h1,h2{color:#f0f5ff;text-shadow:0 0 20px #2864d71c}
+.muted,.stat-label,.tx-main small,.reminder-title small{color:#8da2c2}
+.eyebrow{color:#00e6a0;text-shadow:0 0 14px #00e6a044}
+#monthPicker{
+ color:#dce8ff;background:#0d2039;border:1px solid #3b65a044;
+ color-scheme:dark;box-shadow:inset 0 1px #ffffff08,0 5px 18px #0002;
+}
+.balance-panel{
+ background:
+  radial-gradient(circle at 88% 8%,#326fff38,transparent 33%),
+  linear-gradient(125deg,#0b1b34,#102c56 58%,#102344);
+ border:1px solid #5484ff55;
+ box-shadow:0 15px 38px #0005,0 0 28px #245bff16,inset 0 1px #ffffff12;
+}
+.balance-panel:before{border-color:#70a0ff24;box-shadow:0 0 0 22px #70a0ff0b,0 0 0 45px #70a0ff07}
+.balance-panel:after{background:#ff365f30}
+.balance{color:#fff;text-shadow:0 0 24px #5e91ff55}
+.balance-head{color:#b9cbed}.status-dot{color:#00e6a0;text-shadow:0 0 10px #00e6a0}
+.balance-foot{color:#9db4d6}.balance-foot b{color:#fff}
+.progress-caption{color:#b9cbed}.progress-caption b{color:#00e6a0;text-shadow:0 0 12px #00e6a077}
+.progress-track{background:#ffffff18;border:1px solid #ffffff0b}
+.progress-track span{background:linear-gradient(90deg,#00a9ff,#00e6a0);box-shadow:0 0 15px #00e6a099}
+.balance-note{color:#91a9cd}
+.stat-card,.insight-card,.reminder-card,.transaction,.empty{
+ color:#eaf1ff;
+ background:linear-gradient(145deg,rgba(17,36,62,.96),rgba(10,25,45,.97));
+ border:1px solid rgba(91,139,230,.22);
+ box-shadow:0 9px 24px #0003,inset 0 1px #ffffff08;
+}
+.stat-card:after{background:#5484ff;opacity:.08}
+.stat-card strong{color:#f1f6ff}
+.income-icon{background:#063b36;color:#00e6a0}
+.expense-icon{background:#451c32;color:#ff5477}
+.saving-icon{background:#152e61;color:#78a0ff}
+.insight-chip{color:#9ec0ff;background:#142b50;border-color:#315b9b}
+.insight-card-head b{color:#f0f5ff}
+.insight-card-head small{color:#8198bc}
+.blue-mini{background:#142f65;color:#78a1ff}
+.wine-mini{background:#421c31;color:#ff6482}
+.chart-value{color:#b4caff}
+.chart-track{background:#172b48}
+.chart-track span{background:linear-gradient(180deg,#6b9cff,#245bff);box-shadow:0 0 12px #245bff66}
+.chart-day:nth-child(2n) .chart-track span{background:linear-gradient(180deg,#ff718e,#e92758);box-shadow:0 0 12px #ff365f55}
+.chart-day small{color:#8da2c2}
+.category-symbol{background:#172b49;color:#8db2ff}
+.category-info b{color:#c5d5ef}
+.category-info strong{color:#ff7891}
+.category-track{background:#1a2c46}
+.category-track span{background:linear-gradient(90deg,#ff365f,#ff8a9e);box-shadow:0 0 10px #ff365f55}
+.insight-empty{color:#8399bb}
+.agenda-add{background:linear-gradient(145deg,#00b985,#007e73);box-shadow:0 0 18px #00d59a45;border:1px solid #6dffd044}
+.reminder-icon{background:#073b3b;color:#00e6b0}
+.reminder-card.is-overdue{background:linear-gradient(120deg,#29182b,#172039);border-color:#a83b5b}
+.due-label{color:#00e6a0;background:#063b35}
+.due-label.overdue{color:#ff7891;background:#451d32}
+.paid-btn{background:#063b35;color:#00e6a0}
+.subtle-btn{background:#1b2d49;color:#b4c7e5}
+.delete-reminder{color:#ff6d89}
+.notification-hint{color:#8299bb}
+.tx-icon{background:#142e59;color:#82aaff}
+.tx-amount.income{color:#00e6a0}.tx-amount.expense{color:#ff5477}
+.delete-tx{color:#7890b4}
+.empty{border-style:dashed;border-color:#35527a}
+.empty span{background:#451d32;color:#ff6c8a}
+.empty p{color:#8da2c2}
+.bottom-nav{
+ background:rgba(7,19,35,.92);border-top:1px solid #34527c66;
+ box-shadow:0 -10px 30px #0005;backdrop-filter:blur(22px);
+}
+.nav-item{color:#7189ad}.nav-item.active{color:#78a1ff;text-shadow:0 0 12px #326fff55}
+.nav-item svg{stroke:currentColor}
+.add-circle{
+ background:linear-gradient(145deg,#286bff,#1643bd);color:white;
+ border-color:#091629;box-shadow:0 0 22px #286bff88,0 5px 14px #0005;
+}
+dialog{
+ color:#eaf1ff;background:linear-gradient(145deg,#10233d,#091629);
+ border:1px solid #4269a055;box-shadow:0 25px 90px #000b;
+}
+dialog::backdrop{background:#020815d9;backdrop-filter:blur(8px)}
+.dialog-head h2{color:#f1f6ff}
+.close-btn{color:#9bb4d8;background:#1b3150;border:1px solid #35557e}
+label{color:#c8d8f2}
+label input,label select{
+ color:#edf4ff;background:#091a30;border:1px solid #34557e;
+ color-scheme:dark;box-shadow:inset 0 2px 8px #0003;
+}
+label input::placeholder{color:#7087a9}
+.type-switch{background:#08172a;border:1px solid #28466d}
+.type-btn{color:#8ea5c7}
+.type-btn.selected{color:#fff;background:linear-gradient(120deg,#183d83,#245bff);box-shadow:0 0 15px #245bff44}
+.primary-btn{color:#fff;background:linear-gradient(110deg,#1648c2,#347aff);border:1px solid #81aaff44;box-shadow:0 8px 20px #245bff3b}
+.danger-btn{color:#ff7891;background:#421d31;border:1px solid #9b3654}
+.backup-btn,.subtle-btn{color:#b9cbed;background:#172d4b;border:1px solid #34557a}
+.import-label{border-color:#3c5d85}
+#toast{color:#fff;background:linear-gradient(110deg,#10366d,#245bff);border:1px solid #83aaff44;box-shadow:0 8px 28px #0007}
+button:focus-visible,input:focus-visible,select:focus-visible{outline-color:#00e6a0}
+@media(min-width:600px){
+ body{padding:22px 0}
+ .app-shell{border:1px solid #2b4b78;border-radius:28px;overflow:hidden}
+ .bottom-nav{border-radius:0 0 28px 28px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .balance-panel{animation:neon-breathe 7s ease-in-out infinite alternate}
+ .brand-mark{animation:brand-glow 5s ease-in-out infinite alternate}
+}
+@keyframes neon-breathe{from{box-shadow:0 15px 38px #0005,0 0 18px #245bff14}to{box-shadow:0 18px 42px #0006,0 0 30px #245bff27}}
+@keyframes brand-glow{from{box-shadow:0 0 12px #245bff44}to{box-shadow:0 0 24px #245bff88}}
