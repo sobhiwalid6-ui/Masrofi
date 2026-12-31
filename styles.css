@@ -334,3 +334,5 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline-color:#00e
 
 /* Dashboard tool pages and quick actions */
 .page-hidden{display:none!important}.month-actions{display:flex;align-items:center;gap:8px}.budget-top-btn,.quick-add-top{width:40px;height:40px;display:grid;place-items:center}.budget-top-btn svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.quick-add-top{font-size:22px;color:#fff;background:linear-gradient(140deg,#245bff,#00a9ff);border:1px solid #83aaff55}.bottom-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;padding-inline:8px}.nav-item{min-width:0}.nav-item small{font-size:9px;white-space:nowrap}.tool-page{padding-bottom:12px}.transactions-heading-wrap{padding-bottom:10px}
+
+.receipt-ocr-details{margin:8px 0;padding:10px;border:1px solid #ffffff20;border-radius:12px;background:#ffffff08}.receipt-ocr-details summary{cursor:pointer;color:var(--muted,#9aa8bd);font-size:12px}.receipt-ocr-details pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:180px;overflow:auto;font-size:12px;line-height:1.6;color:var(--text,#fff)}
